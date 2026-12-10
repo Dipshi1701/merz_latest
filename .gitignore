@@ -1,0 +1,48 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment / secrets
+.env
+.env.*
+config.yaml
+
+# Python tooling/cache
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# cPanel / FTP generated
+.ftpquota
+
+# Temporary files
+tmp/
+*.tmp
+*.log
+
+# Backup / archive files
+*.zip
+*.tar
+*.gz
+
+# Downloaded duplicate/backup project
+merz_copy/
+
+# Generated reports
+data/reports/
